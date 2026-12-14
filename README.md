@@ -3,13 +3,13 @@
 **Tout le monde est motivé sur un CV. Sur GitHub, on voit qui a  vraiment bossé.**
 >Rootme 1600 points
 
-Ce dépôt regroupe mes writeups de challenges (Root-Me, CTF), mes certifications et l'avancement de mon homelab.
+Ce dépôt regroupe mes writeups de challenges (Root-Me, CTF), mes certifications.
 
 ## Pourquoi tout arrive d'un coup
 
 Depuis le début, je prends toutes mes notes dans **Notion** : writeups, recherches, avancement du homelab. C'est pour ça qu'il n'y avait pas d'activité sur ce compte avant, et que tout a été publié d'un coup à partir du **2 novembre 2026**.
 
-À partir de maintenant, je mets ce dépôt à jour **régulièrement**, au fur et à mesure de mes challenges et de mon homelab.
+À partir de maintenant, je mets ce dépôt à jour **régulièrement**, au fur et à mesure de mes challenges.
 
 ## Root-Me
 
@@ -23,7 +23,6 @@ Pour chaque challenge, je note ma démarche : reconnaissance, exploitation, puis
 |---|---|
 | [Root-Me](rootme/) | Mes writeups, classés par catégorie |
 | [Certifications](certifications/) | Certifications et attestations obtenues |
-| [Homelab](homelab/) | Architecture, roadmap et avancement de mon lab |
 
 ## Contact
 
