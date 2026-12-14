@@ -27,3 +27,7 @@ Pour chaque challenge, je note ma démarche : reconnaissance, exploitation, puis
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/amine-bella-5a6605343/) · [Root-Me](https://www.root-me.org/Grid2)
+
+## Charte sur L’IA 
+
+Je n'utilise pas L’IA dans la résolution de challenge sa n'a aucun intérêt par contre , pour la mise en page est la correction des faute d’orthographe elle mes d'une grande aide 
